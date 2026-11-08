@@ -4,7 +4,7 @@
  */
 package id.ac.uniska.pbo2.uts;
 
-// Nama: Riyadh Rachmatullah
+// Nama: RIYADH RACHMATULLAH
 // NPM: 2410010510
 
 public enum Kategori {
